@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CallGuard</string>
+
+    <!-- Header -->
+    <string name="ui_subtitle">Call screening and blocking rules</string>
+    <string name="ui_privacy_note">Every decision is made on this device; numbers never leave it</string>
+
+    <!-- Status -->
+    <string name="status_section_title">Status</string>
+    <string name="status_role_title">Call screening role</string>
+    <string name="status_role_held">Granted</string>
+    <string name="status_role_not_held">Not granted</string>
+    <string name="status_role_held_hint">The system sends incoming calls to this app for screening</string>
+    <string name="status_role_request_hint">Grant the role so this app can block or silence calls automatically</string>
+    <string name="status_role_request_button">Grant call screening access</string>
+    <string name="status_role_unavailable">This system does not provide the call screening role</string>
+    <string name="status_contacts_title">Contacts permission</string>
+    <string name="status_contacts_granted">Granted</string>
+    <string name="status_contacts_denied">Denied</string>
+    <string name="status_contacts_explanation">Only used to always allow contacts; denying it affects nothing else</string>
+    <string name="status_contacts_request_button">Request contacts permission</string>
+
+    <!-- Master switch -->
+    <string name="rules_master_title">Master switch</string>
+    <string name="rules_master_label">Enable call screening</string>
+    <string name="rules_master_on_hint">On: calls are handled by the rules below</string>
+    <string name="rules_master_off_hint">Off: every call is allowed</string>
+
+    <!-- Number type policies -->
+    <string name="rules_types_title">Number type policies</string>
+    <string name="rules_types_subtitle">Calls of these types are blocked; the number blacklist, contacts and number whitelist take priority</string>
+    <string name="rules_block_international">International numbers</string>
+    <string name="rules_block_international_hint">Block calls from outside mainland China, Hong Kong, Macau and Taiwan; US numbers are not international here and follow the location rules</string>
+    <string name="rules_block_toll_free">Toll-free numbers (400 / 800)</string>
+    <string name="rules_block_toll_free_hint">Block 400 / 800 toll-free numbers and US toll-free numbers such as 800 / 888</string>
+    <string name="rules_block_service_short">95 / 96 service numbers</string>
+    <string name="rules_block_service_short_hint">Block short service numbers starting with 95 or 96</string>
+    <string name="rules_block_hidden">Hidden numbers</string>
+    <string name="rules_block_hidden_hint">Block calls that do not show a number</string>
+    <string name="rules_block_virtual_carrier">Virtual carriers</string>
+    <string name="rules_block_virtual_carrier_hint">Block mobile numbers from virtual carriers; contacts and the whitelist still take priority</string>
+    <string name="rules_allow_contacts">Always allow contacts</string>
+    <string name="rules_allow_contacts_hint">Requires the contacts permission; has no effect without it</string>
+
+    <!-- Whitelist -->
+    <string name="whitelist_section_title">Whitelist</string>
+    <string name="whitelist_section_hint">Calls matching the whitelist are allowed and take priority over the number type policies; the number blacklist and location blacklist take priority over the whitelist</string>
+    <string name="whitelist_province_title">Province</string>
+    <string name="whitelist_city_title">City</string>
+    <string name="whitelist_area_code_title">Area code</string>
+    <string name="whitelist_us_state_title">US state</string>
+    <string name="whitelist_us_city_title">US city</string>
+    <string name="whitelist_selected_count">%1$d selected</string>
+    <string name="whitelist_none_selected">None selected</string>
+    <string name="whitelist_choose_button">Choose</string>
+    <string name="whitelist_edit_button">Edit</string>
+    <string name="whitelist_numbers_title">Number whitelist</string>
+    <string name="whitelist_numbers_hint">Enter a full number or a prefix ending with * (for example 0571*); spaces and dashes are removed, and +86 is stripped from mainland China numbers</string>
+
+    <!-- Number list editor (shared by the whitelist and the blacklist) -->
+    <string name="list_input_label">Number or prefix</string>
+    <string name="list_input_placeholder">e.g. 13800138000 or 400*</string>
+    <string name="list_input_invalid">Enter at least 3 digits; add * at the end for a prefix</string>
+    <string name="list_add_button">Add</string>
+    <string name="list_delete_button">Delete</string>
+    <string name="list_empty">No numbers added yet</string>
+    <string name="list_selected_count">%1$d items</string>
+    <string name="list_separator">", "</string>
+
+    <!-- Blacklist -->
+    <string name="blacklist_section_title">Blacklist</string>
+    <string name="blacklist_section_hint">Calls matching the blacklist are blocked, ahead of contacts and the whitelist</string>
+    <string name="blacklist_numbers_title">Number blacklist</string>
+    <string name="blacklist_numbers_hint">Enter a full number or a prefix ending with * (for example 400*); a prefix needs at least 3 digits</string>
+
+    <!-- Location blacklist -->
+    <string name="region_blacklist_section_title">Location blacklist</string>
+    <string name="region_blacklist_section_hint">Block calls from chosen provinces and cities, or US states and cities; contacts and the number whitelist take priority, and the location blacklist takes priority over the location whitelist</string>
+    <string name="region_blacklist_province_title">Province</string>
+    <string name="region_blacklist_city_title">City</string>
+    <string name="region_blacklist_us_state_title">US state</string>
+    <string name="region_blacklist_us_city_title">US city</string>
+    <string name="region_blacklist_landline_note">Mobile numbers are matched by their number prefix, landlines by the province / city of their area code; when one area code covers several cities, a call is blocked if any of them is blacklisted. Numbers that are not in the prefix database are not affected.</string>
+    <string name="region_blacklist_us_note">US numbers are resolved to a state by area code, and most of them to a city as well; a few area codes have no city data, so they are resolved to the state only. Numbers whose area code is not in the data are not affected.</string>
+
+    <!-- Searchable multi-select dialogs -->
+    <string name="dialog_province_title">Choose provinces</string>
+    <string name="dialog_city_title">Choose cities</string>
+    <string name="dialog_area_code_title">Choose area codes</string>
+    <string name="dialog_us_state_title">Choose US states</string>
+    <string name="dialog_us_city_title">Choose US cities</string>
+    <string name="dialog_search_province">Search provinces</string>
+    <string name="dialog_search_city">Search cities or provinces</string>
+    <string name="dialog_search_area_code">Search area codes</string>
+    <string name="dialog_search_us_state">Search state name or code</string>
+    <string name="dialog_search_us_city">Search cities or states</string>
+    <string name="dialog_clear_selection">Clear selection</string>
+    <string name="dialog_done">Done</string>
+    <string name="dialog_no_match">No matches</string>
+    <string name="dialog_loading_provinces">Loading provinces…</string>
+    <string name="dialog_loading_cities">Loading cities…</string>
+    <string name="dialog_loading_area_codes">Loading area codes…</string>
+    <string name="dialog_loading_us_states">Loading states…</string>
+    <string name="dialog_loading_us_cities">Loading cities…</string>
+
+    <!-- Fallback actions -->
+    <string name="fallback_section_title">Fallback actions</string>
+    <string name="fallback_section_subtitle">What to do when a call matches no whitelist or cannot be identified</string>
+    <string name="fallback_default_title">Not in the whitelist</string>
+    <string name="fallback_not_found_title">Not in the prefix database</string>
+    <string name="fallback_unclassified_title">Cannot be classified</string>
+    <string name="action_allow">Allow</string>
+    <string name="action_silence">Silence</string>
+    <string name="action_block">Block</string>
+
+    <!-- Call log -->
+    <string name="log_section_title">Call log</string>
+    <string name="log_count">%1$d entries</string>
+    <string name="log_clear_button">Clear</string>
+    <string name="log_empty">No calls logged yet</string>
+    <string name="log_empty_hint">Screened calls are logged here (the 200 most recent are shown)</string>
+    <string name="log_reason_prefix">Reason: %1$s</string>
+    <string name="log_reason_with_detail">Reason: %1$s · %2$s</string>
+    <string name="log_elapsed_format">%1$d ms</string>
+    <string name="value_unknown_number">Unknown number</string>
+    <string name="value_unknown">Unknown</string>
+
+    <!-- Diagnostics -->
+    <string name="diag_section_title">Diagnostics</string>
+    <string name="diag_reset_button">Reset</string>
+    <string name="diag_screened">Calls screened</string>
+    <string name="diag_blocked">Calls blocked</string>
+    <string name="diag_last_call_title">Last call</string>
+    <string name="diag_no_last_call">No call has been screened yet</string>
+    <string name="diag_last_number">Number</string>
+    <string name="diag_last_decision">Decision</string>
+    <string name="diag_last_elapsed">Elapsed</string>
+    <string name="diag_last_time">Time</string>
+    <string name="diag_elapsed_value">%1$d ms</string>
+    <string name="diag_decision_format">%1$s · %2$s</string>
+
+    <!-- Reason labels (Reason enum) -->
+    <string name="reason_disabled">Rules disabled</string>
+    <string name="reason_contact">Contact</string>
+    <string name="reason_whitelist_number">Number whitelist</string>
+    <string name="reason_whitelist_area_code">Area code whitelist</string>
+    <string name="reason_whitelist_province">Province whitelist</string>
+    <string name="reason_whitelist_city">City whitelist</string>
+    <string name="reason_whitelist_us_state">US state whitelist</string>
+    <string name="reason_whitelist_us_city">US city whitelist</string>
+    <string name="reason_block_international">International number</string>
+    <string name="reason_block_toll_free">Toll-free number</string>
+    <string name="reason_block_service_short">95 / 96 service number</string>
+    <string name="reason_block_hidden">Hidden number</string>
+    <string name="reason_block_virtual_carrier">Virtual carrier</string>
+    <string name="reason_not_in_whitelist">Not in the whitelist</string>
+    <string name="reason_number_not_found">Not in the prefix database</string>
+    <string name="reason_unclassified">Cannot be classified</string>
+    <string name="reason_blacklist_number">Number blacklist</string>
+    <string name="reason_blacklist_region">Location blacklist</string>
+
+    <!-- Decision details -->
+    <string name="detail_prefix">Prefix %1$s</string>
+    <string name="detail_area">Area code %1$s</string>
+    <string name="detail_area_unknown">Area code unknown</string>
+    <string name="detail_area_suffix"> (area code %1$s)</string>
+    <string name="detail_intl">Region %1$s</string>
+    <string name="detail_allowed_hidden">Hidden number allowed</string>
+    <string name="detail_allowed_international">International number allowed</string>
+    <string name="detail_allowed_toll_free">Toll-free number allowed</string>
+    <string name="detail_allowed_service_short">Service number allowed</string>
+    <string name="detail_allowed_other">Allowed by type policy</string>
+    <string name="detail_not_incoming">Not an incoming call</string>
+    <string name="detail_exception">Allowed after an error: %1$s</string>
+
+    <!-- Carriers -->
+    <string name="carrier_cmcc">China Mobile</string>
+    <string name="carrier_cucc">China Unicom</string>
+    <string name="carrier_ctcc">China Telecom</string>
+    <string name="carrier_ctcc_virtual">China Telecom virtual carrier</string>
+    <string name="carrier_cucc_virtual">China Unicom virtual carrier</string>
+    <string name="carrier_cmcc_virtual">China Mobile virtual carrier</string>
+    <string name="carrier_cbcc">China Broadnet</string>
+    <string name="carrier_cbcc_virtual">China Broadnet virtual carrier</string>
+    <string name="carrier_unknown">Unknown carrier</string>
+
+    <!-- Prefix database -->
+    <string name="data_section_title">Prefix database</string>
+    <string name="data_section_hint">The app does not go online; to update the data, import a phone.dat file by hand. The file is validated first, and a failed import leaves the current data untouched</string>
+    <string name="data_loading">Reading data info…</string>
+    <string name="data_version_label">Version</string>
+    <string name="data_source_label">Source</string>
+    <string name="data_source_asset">Built in</string>
+    <string name="data_source_imported">Imported</string>
+    <string name="data_imported_at_label">Imported</string>
+    <string name="data_records_label">Records</string>
+    <string name="data_area_codes_label">Area codes</string>
+    <string name="data_backup_label">Rollback</string>
+    <string name="data_backup_yes">Available</string>
+    <string name="data_backup_no">None</string>
+    <string name="data_import_button">Import data file</string>
+    <string name="data_rollback_button">Roll back</string>
+    <string name="data_reset_button">Restore built-in data</string>
+    <string name="data_busy">Working…</string>
+    <string name="data_open_failed">Cannot open the selected file</string>
+    <string name="data_import_success">Imported data version %1$s with %2$d prefix records</string>
+    <string name="data_rollback_success">Rolled back to data version %1$s</string>
+    <string name="data_reset_success">Restored the built-in data (version %1$s)</string>
+    <string name="data_reset_confirm_title">Restore built-in data?</string>
+    <string name="data_reset_confirm_message">The imported data file and its backup will be deleted; you will have to import them again.</string>
+    <string name="data_version_value">%1$s (20%2$s-%3$s)</string>
+
+    <!-- Prefix database: failure reasons -->
+    <string name="data_error_file_too_small">The file is too small to be a phone.dat</string>
+    <string name="data_error_bad_version">The version is not 4 digits</string>
+    <string name="data_error_bad_index_offset">The index offset is outside the file</string>
+    <string name="data_error_bad_index_length">The index length is not a multiple of 9</string>
+    <string name="data_error_too_few_records">Too few prefix records; the file is not a complete database</string>
+    <string name="data_error_index_not_sorted">The index is not sorted by prefix</string>
+    <string name="data_error_bad_prefix">A prefix is not 7 digits</string>
+    <string name="data_error_bad_record_offset">A record offset is out of range</string>
+    <string name="data_error_bad_record">A record is incomplete</string>
+    <string name="data_error_bad_structure">The file structure is invalid</string>
+    <string name="data_error_too_few_area_codes">Too few area codes</string>
+    <string name="data_error_read_failed">Failed to read the file: %1$s</string>
+    <string name="data_error_file_too_large">The file is too large (over %1$s MB)</string>
+    <string name="data_error_file_empty">The file is empty</string>
+    <string name="data_error_write_failed">Failed to write the file: %1$s</string>
+    <string name="data_error_nothing_to_rollback">There is no version to roll back to</string>
+    <string name="data_error_already_built_in">The built-in data is already in use</string>
+
+    <!-- Rule import and export -->
+    <string name="rules_file_section_title">Rule backup</string>
+    <string name="rules_file_section_hint">Export the current rules to a JSON file, or restore them from a file; importing overwrites the current rules</string>
+    <string name="rules_export_button">Export rules</string>
+    <string name="rules_import_button">Import rules</string>
+    <string name="rules_busy">Working…</string>
+    <string name="rules_export_success">Rules exported</string>
+    <string name="rules_export_failed">Export failed: cannot write to the selected file</string>
+    <string name="rules_import_success">Rules imported and active</string>
+    <string name="rules_import_failed">Import failed: %1$s</string>
+    <string name="rules_open_failed">Cannot open the selected file</string>
+    <string name="rules_file_too_large">The file is too large to be a rules file</string>
+    <string name="rules_read_failed">Failed to read the file</string>
+    <string name="rules_import_confirm_title">Import rules?</string>
+    <string name="rules_import_confirm_message">The current rules will be overwritten by the selected file. Exporting a backup first is recommended.</string>
+    <string name="rules_error_not_json">not valid JSON</string>
+    <string name="rules_error_not_object">the top level is not a JSON object</string>
+    <string name="rules_error_wrong_format">not a CallGuard rules file</string>
+    <string name="rules_error_version_too_high">the rules file version is too new: %1$s</string>
+
+    <!-- Language -->
+    <string name="language_section_title">Language</string>
+    <string name="language_section_hint">The interface switches immediately; rules and the call log are not affected</string>
+    <string name="language_system">Follow system</string>
+    <string name="language_zh_cn">简体中文</string>
+    <string name="language_en_us">English (US)</string>
+
+    <!-- Common dialogs -->
+    <string name="dialog_confirm">Confirm</string>
+    <string name="dialog_cancel">Cancel</string>
+
+    <!-- US state names -->
+    <string name="us_state_AK">Alaska</string>
+    <string name="us_state_AL">Alabama</string>
+    <string name="us_state_AR">Arkansas</string>
+    <string name="us_state_AZ">Arizona</string>
+    <string name="us_state_CA">California</string>
+    <string name="us_state_CO">Colorado</string>
+    <string name="us_state_CT">Connecticut</string>
+    <string name="us_state_DC">District of Columbia</string>
+    <string name="us_state_DE">Delaware</string>
+    <string name="us_state_FL">Florida</string>
+    <string name="us_state_GA">Georgia</string>
+    <string name="us_state_HI">Hawaii</string>
+    <string name="us_state_IA">Iowa</string>
+    <string name="us_state_ID">Idaho</string>
+    <string name="us_state_IL">Illinois</string>
+    <string name="us_state_IN">Indiana</string>
+    <string name="us_state_KS">Kansas</string>
+    <string name="us_state_KY">Kentucky</string>
+    <string name="us_state_LA">Louisiana</string>
+    <string name="us_state_MA">Massachusetts</string>
+    <string name="us_state_MD">Maryland</string>
+    <string name="us_state_ME">Maine</string>
+    <string name="us_state_MI">Michigan</string>
+    <string name="us_state_MN">Minnesota</string>
+    <string name="us_state_MO">Missouri</string>
+    <string name="us_state_MS">Mississippi</string>
+    <string name="us_state_MT">Montana</string>
+    <string name="us_state_NC">North Carolina</string>
+    <string name="us_state_ND">North Dakota</string>
+    <string name="us_state_NE">Nebraska</string>
+    <string name="us_state_NH">New Hampshire</string>
+    <string name="us_state_NJ">New Jersey</string>
+    <string name="us_state_NM">New Mexico</string>
+    <string name="us_state_NV">Nevada</string>
+    <string name="us_state_NY">New York</string>
+    <string name="us_state_OH">Ohio</string>
+    <string name="us_state_OK">Oklahoma</string>
+    <string name="us_state_OR">Oregon</string>
+    <string name="us_state_PA">Pennsylvania</string>
+    <string name="us_state_RI">Rhode Island</string>
+    <string name="us_state_SC">South Carolina</string>
+    <string name="us_state_SD">South Dakota</string>
+    <string name="us_state_TN">Tennessee</string>
+    <string name="us_state_TX">Texas</string>
+    <string name="us_state_UT">Utah</string>
+    <string name="us_state_VA">Virginia</string>
+    <string name="us_state_VT">Vermont</string>
+    <string name="us_state_WA">Washington</string>
+    <string name="us_state_WI">Wisconsin</string>
+    <string name="us_state_WV">West Virginia</string>
+    <string name="us_state_WY">Wyoming</string>
+</resources>

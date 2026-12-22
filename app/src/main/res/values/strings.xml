@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CallGuard</string>
+
+    <!-- 顶部标题 -->
+    <string name="ui_subtitle">来电筛选与拦截规则</string>
+    <string name="ui_privacy_note">所有判断均在本机完成，号码不会离开设备</string>
+
+    <!-- 运行状态 -->
+    <string name="status_section_title">运行状态</string>
+    <string name="status_role_title">通话筛选角色</string>
+    <string name="status_role_held">已持有</string>
+    <string name="status_role_not_held">未持有</string>
+    <string name="status_role_held_hint">系统会将来电交给本应用筛选</string>
+    <string name="status_role_request_hint">授予角色后，本应用才能自动拦截或静音来电</string>
+    <string name="status_role_request_button">授予通话筛选权限</string>
+    <string name="status_role_unavailable">当前系统不支持通话筛选角色</string>
+    <string name="status_contacts_title">通讯录权限</string>
+    <string name="status_contacts_granted">已授权</string>
+    <string name="status_contacts_denied">未授权</string>
+    <string name="status_contacts_explanation">仅用于联系人始终放行，拒绝不影响其他功能</string>
+    <string name="status_contacts_request_button">申请通讯录权限</string>
+
+    <!-- 规则总开关 -->
+    <string name="rules_master_title">规则总开关</string>
+    <string name="rules_master_label">启用来电筛选</string>
+    <string name="rules_master_on_hint">已启用，按下方规则处理来电</string>
+    <string name="rules_master_off_hint">已停用，所有来电直接放行</string>
+
+    <!-- 号码类型策略 -->
+    <string name="rules_types_title">号码类型策略</string>
+    <string name="rules_types_subtitle">命中以下类型时拦截；黑名单、联系人、号码白名单优先</string>
+    <string name="rules_block_international">境外号码</string>
+    <string name="rules_block_international_hint">拦截境外及港澳台来电；美国号码不算境外，按归属地规则处理</string>
+    <string name="rules_block_toll_free">免费电话（400 / 800）</string>
+    <string name="rules_block_toll_free_hint">拦截 400、800 开头的免费电话，以及美国 800 / 888 等免费电话</string>
+    <string name="rules_block_service_short">95 / 96 短号</string>
+    <string name="rules_block_service_short_hint">拦截 95、96 开头的服务短号</string>
+    <string name="rules_block_hidden">隐藏号码</string>
+    <string name="rules_block_hidden_hint">拦截未显示号码的来电</string>
+    <string name="rules_block_virtual_carrier">虚拟运营商</string>
+    <string name="rules_block_virtual_carrier_hint">拦截虚拟运营商手机号；联系人、白名单仍优先</string>
+    <string name="rules_allow_contacts">通讯录联系人始终放行</string>
+    <string name="rules_allow_contacts_hint">需要通讯录权限；未授权时不会生效</string>
+
+    <!-- 白名单 -->
+    <string name="whitelist_section_title">白名单</string>
+    <string name="whitelist_section_hint">命中白名单的来电直接放行，优先于号码类型策略；号码黑名单与归属地黑名单优先于白名单</string>
+    <string name="whitelist_province_title">省份</string>
+    <string name="whitelist_city_title">城市</string>
+    <string name="whitelist_area_code_title">区号</string>
+    <string name="whitelist_us_state_title">美国州</string>
+    <string name="whitelist_us_city_title">美国城市</string>
+    <string name="whitelist_selected_count">已选 %1$d 项</string>
+    <string name="whitelist_none_selected">未选择</string>
+    <string name="whitelist_choose_button">选择</string>
+    <string name="whitelist_edit_button">编辑</string>
+    <string name="whitelist_numbers_title">号码白名单</string>
+    <string name="whitelist_numbers_hint">输入完整号码或以 * 结尾的前缀（如 0571*）；自动去除空格和短横线，境内号码去掉 +86</string>
+
+    <!-- 号码名单编辑（白名单与黑名单共用） -->
+    <string name="list_input_label">号码或前缀</string>
+    <string name="list_input_placeholder">如 13800138000 或 400*</string>
+    <string name="list_input_invalid">请输入至少 3 位数字，末尾可加 * 表示前缀</string>
+    <string name="list_add_button">添加</string>
+    <string name="list_delete_button">删除</string>
+    <string name="list_empty">暂未添加号码</string>
+    <string name="list_selected_count">共 %1$d 项</string>
+    <string name="list_separator">、</string>
+
+    <!-- 黑名单 -->
+    <string name="blacklist_section_title">黑名单</string>
+    <string name="blacklist_section_hint">命中黑名单的来电直接拦截，优先于通讯录与白名单</string>
+    <string name="blacklist_numbers_title">号码黑名单</string>
+    <string name="blacklist_numbers_hint">输入完整号码或以 * 结尾的前缀（如 400*），前缀至少 3 位数字</string>
+
+    <!-- 归属地黑名单 -->
+    <string name="region_blacklist_section_title">归属地黑名单</string>
+    <string name="region_blacklist_section_hint">拦截指定省、市或美国州、市的来电；通讯录联系人与号码白名单优先，归属地黑名单优先于归属地白名单</string>
+    <string name="region_blacklist_province_title">省份</string>
+    <string name="region_blacklist_city_title">城市</string>
+    <string name="region_blacklist_us_state_title">美国州</string>
+    <string name="region_blacklist_us_city_title">美国城市</string>
+    <string name="region_blacklist_landline_note">手机按号段归属地判断，固话按区号归属的省 / 市判断；同一区号对应多个城市时，其中任一城市在黑名单里就拦截。号段库查不到的号码不受影响。</string>
+    <string name="region_blacklist_us_note">美国号码按区号判断到州，多数还能进一步判断到城市；少数区号没有城市数据，只能按州判断。区号不在数据里的号码不受影响。</string>
+
+    <!-- 可搜索多选对话框 -->
+    <string name="dialog_province_title">选择省份</string>
+    <string name="dialog_city_title">选择城市</string>
+    <string name="dialog_area_code_title">选择区号</string>
+    <string name="dialog_us_state_title">选择美国州</string>
+    <string name="dialog_us_city_title">选择美国城市</string>
+    <string name="dialog_search_province">搜索省份</string>
+    <string name="dialog_search_city">搜索城市或省份</string>
+    <string name="dialog_search_area_code">搜索区号</string>
+    <string name="dialog_search_us_state">搜索州名或代码</string>
+    <string name="dialog_search_us_city">搜索城市或州</string>
+    <string name="dialog_clear_selection">清空已选</string>
+    <string name="dialog_done">完成</string>
+    <string name="dialog_no_match">没有匹配项</string>
+    <string name="dialog_loading_provinces">正在加载省份列表…</string>
+    <string name="dialog_loading_cities">正在加载城市列表…</string>
+    <string name="dialog_loading_area_codes">正在加载区号列表…</string>
+    <string name="dialog_loading_us_states">正在加载州列表…</string>
+    <string name="dialog_loading_us_cities">正在加载城市列表…</string>
+
+    <!-- 兜底动作 -->
+    <string name="fallback_section_title">兜底动作</string>
+    <string name="fallback_section_subtitle">未命中白名单或无法判断时执行的动作</string>
+    <string name="fallback_default_title">不在白名单时</string>
+    <string name="fallback_not_found_title">号段库查不到时</string>
+    <string name="fallback_unclassified_title">无法归类时</string>
+    <string name="action_allow">放行</string>
+    <string name="action_silence">静音</string>
+    <string name="action_block">拦截</string>
+
+    <!-- 拦截记录 -->
+    <string name="log_section_title">拦截记录</string>
+    <string name="log_count">共 %1$d 条</string>
+    <string name="log_clear_button">清空</string>
+    <string name="log_empty">暂无拦截记录</string>
+    <string name="log_empty_hint">来电经过筛选后会记录在这里（最多显示最近 200 条）</string>
+    <string name="log_reason_prefix">原因：%1$s</string>
+    <string name="log_reason_with_detail">原因：%1$s · %2$s</string>
+    <string name="log_elapsed_format">耗时 %1$d ms</string>
+    <string name="value_unknown_number">未知号码</string>
+    <string name="value_unknown">未知</string>
+
+    <!-- 诊断 -->
+    <string name="diag_section_title">诊断</string>
+    <string name="diag_reset_button">重置</string>
+    <string name="diag_screened">已筛选来电</string>
+    <string name="diag_blocked">已拦截</string>
+    <string name="diag_last_call_title">最后一通来电</string>
+    <string name="diag_no_last_call">暂无来电筛选记录</string>
+    <string name="diag_last_number">号码</string>
+    <string name="diag_last_decision">决策</string>
+    <string name="diag_last_elapsed">耗时</string>
+    <string name="diag_last_time">时间</string>
+    <string name="diag_elapsed_value">%1$d ms</string>
+    <string name="diag_decision_format">%1$s · %2$s</string>
+
+    <!-- 原因标签（对应 Reason 枚举） -->
+    <string name="reason_disabled">规则未启用</string>
+    <string name="reason_contact">通讯录联系人</string>
+    <string name="reason_whitelist_number">号码白名单</string>
+    <string name="reason_whitelist_area_code">区号白名单</string>
+    <string name="reason_whitelist_province">省级白名单</string>
+    <string name="reason_whitelist_city">市级白名单</string>
+    <string name="reason_whitelist_us_state">美国州白名单</string>
+    <string name="reason_whitelist_us_city">美国城市白名单</string>
+    <string name="reason_block_international">境外号码</string>
+    <string name="reason_block_toll_free">免费电话</string>
+    <string name="reason_block_service_short">95 / 96 短号</string>
+    <string name="reason_block_hidden">隐藏号码</string>
+    <string name="reason_block_virtual_carrier">虚拟运营商</string>
+    <string name="reason_not_in_whitelist">不在白名单</string>
+    <string name="reason_number_not_found">号段库无记录</string>
+    <string name="reason_unclassified">无法归类</string>
+    <string name="reason_blacklist_number">号码黑名单</string>
+    <string name="reason_blacklist_region">归属地黑名单</string>
+
+    <!-- 决策明细 -->
+    <string name="detail_prefix">前缀 %1$s</string>
+    <string name="detail_area">区号 %1$s</string>
+    <string name="detail_area_unknown">区号未知</string>
+    <string name="detail_area_suffix">（区号 %1$s）</string>
+    <string name="detail_intl">地区 %1$s</string>
+    <string name="detail_allowed_hidden">隐藏号码放行</string>
+    <string name="detail_allowed_international">境外号码放行</string>
+    <string name="detail_allowed_toll_free">免费电话放行</string>
+    <string name="detail_allowed_service_short">服务短号放行</string>
+    <string name="detail_allowed_other">按类型策略放行</string>
+    <string name="detail_not_incoming">非来电</string>
+    <string name="detail_exception">异常兜底放行：%1$s</string>
+
+    <!-- 运营商 -->
+    <string name="carrier_cmcc">中国移动</string>
+    <string name="carrier_cucc">中国联通</string>
+    <string name="carrier_ctcc">中国电信</string>
+    <string name="carrier_ctcc_virtual">中国电信虚拟运营商</string>
+    <string name="carrier_cucc_virtual">中国联通虚拟运营商</string>
+    <string name="carrier_cmcc_virtual">中国移动虚拟运营商</string>
+    <string name="carrier_cbcc">中国广电</string>
+    <string name="carrier_cbcc_virtual">中国广电虚拟运营商</string>
+    <string name="carrier_unknown">未知运营商</string>
+
+    <!-- 号段数据 -->
+    <string name="data_section_title">号段数据</string>
+    <string name="data_section_hint">应用不联网，更新数据需要手动导入 phone.dat 文件；导入前会校验，失败不影响现有数据</string>
+    <string name="data_loading">正在读取数据信息…</string>
+    <string name="data_version_label">数据版本</string>
+    <string name="data_source_label">数据来源</string>
+    <string name="data_source_asset">内置</string>
+    <string name="data_source_imported">手动导入</string>
+    <string name="data_imported_at_label">导入时间</string>
+    <string name="data_records_label">号段记录</string>
+    <string name="data_area_codes_label">区号数量</string>
+    <string name="data_backup_label">可回滚</string>
+    <string name="data_backup_yes">有</string>
+    <string name="data_backup_no">无</string>
+    <string name="data_import_button">导入数据文件</string>
+    <string name="data_rollback_button">回滚上一版</string>
+    <string name="data_reset_button">恢复内置数据</string>
+    <string name="data_busy">正在处理…</string>
+    <string name="data_open_failed">无法打开所选文件</string>
+    <string name="data_import_success">已导入数据版本 %1$s，共 %2$d 条号段记录</string>
+    <string name="data_rollback_success">已回滚到数据版本 %1$s</string>
+    <string name="data_reset_success">已恢复内置数据（版本 %1$s）</string>
+    <string name="data_reset_confirm_title">恢复内置数据？</string>
+    <string name="data_reset_confirm_message">导入的数据文件和备份都会被删除，之后只能重新导入。</string>
+    <string name="data_version_value">%1$s（20%2$s 年 %3$s 月）</string>
+
+    <!-- 号段数据：失败原因 -->
+    <string name="data_error_file_too_small">文件太小，不是 phone.dat</string>
+    <string name="data_error_bad_version">版本号不是 4 位数字</string>
+    <string name="data_error_bad_index_offset">索引区偏移超出文件范围</string>
+    <string name="data_error_bad_index_length">索引区长度不是 9 的整数倍</string>
+    <string name="data_error_too_few_records">号段记录过少，不是完整的号段库</string>
+    <string name="data_error_index_not_sorted">索引区未按号段升序排列</string>
+    <string name="data_error_bad_prefix">号段不是 7 位数字</string>
+    <string name="data_error_bad_record_offset">记录偏移越界</string>
+    <string name="data_error_bad_record">记录内容不完整</string>
+    <string name="data_error_bad_structure">文件结构非法</string>
+    <string name="data_error_too_few_area_codes">区号数量过少</string>
+    <string name="data_error_read_failed">读取文件失败：%1$s</string>
+    <string name="data_error_file_too_large">文件过大，超过 %1$s MB</string>
+    <string name="data_error_file_empty">文件为空</string>
+    <string name="data_error_write_failed">写入失败：%1$s</string>
+    <string name="data_error_nothing_to_rollback">没有可回滚的版本</string>
+    <string name="data_error_already_built_in">当前已是内置数据</string>
+
+    <!-- 规则导入导出 -->
+    <string name="rules_file_section_title">规则备份</string>
+    <string name="rules_file_section_hint">把当前规则导出为 JSON 文件，或从文件恢复；导入会覆盖当前规则</string>
+    <string name="rules_export_button">导出规则</string>
+    <string name="rules_import_button">导入规则</string>
+    <string name="rules_busy">正在处理…</string>
+    <string name="rules_export_success">规则已导出</string>
+    <string name="rules_export_failed">导出失败，无法写入所选文件</string>
+    <string name="rules_import_success">规则已导入并生效</string>
+    <string name="rules_import_failed">导入失败：%1$s</string>
+    <string name="rules_open_failed">无法打开所选文件</string>
+    <string name="rules_file_too_large">文件过大，不是规则文件</string>
+    <string name="rules_read_failed">读取文件失败</string>
+    <string name="rules_import_confirm_title">导入规则？</string>
+    <string name="rules_import_confirm_message">当前规则会被所选文件的内容覆盖，建议先导出备份。</string>
+    <string name="rules_error_not_json">不是合法的 JSON</string>
+    <string name="rules_error_not_object">顶层必须是 JSON 对象</string>
+    <string name="rules_error_wrong_format">不是 CallGuard 规则文件</string>
+    <string name="rules_error_version_too_high">规则文件版本过高：%1$s</string>
+
+    <!-- 语言 -->
+    <string name="language_section_title">语言</string>
+    <string name="language_section_hint">切换后界面立即生效；规则与拦截记录不受影响</string>
+    <string name="language_system">跟随系统</string>
+    <string name="language_zh_cn">简体中文</string>
+    <string name="language_en_us">English (US)</string>
+
+    <!-- 通用对话框 -->
+    <string name="dialog_confirm">确定</string>
+    <string name="dialog_cancel">取消</string>
+
+    <!-- 美国州名 -->
+    <string name="us_state_AK">阿拉斯加州</string>
+    <string name="us_state_AL">亚拉巴马州</string>
+    <string name="us_state_AR">阿肯色州</string>
+    <string name="us_state_AZ">亚利桑那州</string>
+    <string name="us_state_CA">加利福尼亚州</string>
+    <string name="us_state_CO">科罗拉多州</string>
+    <string name="us_state_CT">康涅狄格州</string>
+    <string name="us_state_DC">华盛顿哥伦比亚特区</string>
+    <string name="us_state_DE">特拉华州</string>
+    <string name="us_state_FL">佛罗里达州</string>
+    <string name="us_state_GA">佐治亚州</string>
+    <string name="us_state_HI">夏威夷州</string>
+    <string name="us_state_IA">艾奥瓦州</string>
+    <string name="us_state_ID">爱达荷州</string>
+    <string name="us_state_IL">伊利诺伊州</string>
+    <string name="us_state_IN">印第安纳州</string>
+    <string name="us_state_KS">堪萨斯州</string>
+    <string name="us_state_KY">肯塔基州</string>
+    <string name="us_state_LA">路易斯安那州</string>
+    <string name="us_state_MA">马萨诸塞州</string>
+    <string name="us_state_MD">马里兰州</string>
+    <string name="us_state_ME">缅因州</string>
+    <string name="us_state_MI">密歇根州</string>
+    <string name="us_state_MN">明尼苏达州</string>
+    <string name="us_state_MO">密苏里州</string>
+    <string name="us_state_MS">密西西比州</string>
+    <string name="us_state_MT">蒙大拿州</string>
+    <string name="us_state_NC">北卡罗来纳州</string>
+    <string name="us_state_ND">北达科他州</string>
+    <string name="us_state_NE">内布拉斯加州</string>
+    <string name="us_state_NH">新罕布什尔州</string>
+    <string name="us_state_NJ">新泽西州</string>
+    <string name="us_state_NM">新墨西哥州</string>
+    <string name="us_state_NV">内华达州</string>
+    <string name="us_state_NY">纽约州</string>
+    <string name="us_state_OH">俄亥俄州</string>
+    <string name="us_state_OK">俄克拉荷马州</string>
+    <string name="us_state_OR">俄勒冈州</string>
+    <string name="us_state_PA">宾夕法尼亚州</string>
+    <string name="us_state_RI">罗得岛州</string>
+    <string name="us_state_SC">南卡罗来纳州</string>
+    <string name="us_state_SD">南达科他州</string>
+    <string name="us_state_TN">田纳西州</string>
+    <string name="us_state_TX">得克萨斯州</string>
+    <string name="us_state_UT">犹他州</string>
+    <string name="us_state_VA">弗吉尼亚州</string>
+    <string name="us_state_VT">佛蒙特州</string>
+    <string name="us_state_WA">华盛顿州</string>
+    <string name="us_state_WI">威斯康星州</string>
+    <string name="us_state_WV">西弗吉尼亚州</string>
+    <string name="us_state_WY">怀俄明州</string>
+</resources>
